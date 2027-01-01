@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" font-family="PingFang SC,sans-serif">
+<rect width="900" height="900" fill="#fff"/>
+<text x="30" y="45" font-size="26" font-weight="bold" fill="#222">DOIO 剪映速查（左手在键盘，右手握鼠标）</text>
+<rect x="30" y="80" width="115" height="115" rx="14" fill="#E8EEF2" stroke="#555"/>
+<text x="87" y="132" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⌘Z</text>
+<text x="87" y="168" font-size="17" text-anchor="middle" fill="#333">撤销</text>
+<rect x="155" y="80" width="115" height="115" rx="14" fill="#E8EEF2" stroke="#555"/>
+<text x="212" y="132" font-size="24" text-anchor="middle" font-weight="bold" fill="#222">⇧⌘Z</text>
+<text x="212" y="168" font-size="17" text-anchor="middle" fill="#333">重做</text>
+<rect x="280" y="80" width="115" height="115" rx="14" fill="#E8EEF2" stroke="#555"/>
+<text x="337" y="132" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⌘C</text>
+<text x="337" y="168" font-size="17" text-anchor="middle" fill="#333">复制</text>
+<rect x="405" y="80" width="115" height="115" rx="14" fill="#E8EEF2" stroke="#555"/>
+<text x="462" y="132" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⌘V</text>
+<text x="462" y="168" font-size="17" text-anchor="middle" fill="#333">粘贴</text>
+<rect x="30" y="205" width="115" height="115" rx="14" fill="#2BB5A8" stroke="#555"/>
+<text x="87" y="257" font-size="30" text-anchor="middle" font-weight="bold" fill="#fff">Q</text>
+<text x="87" y="293" font-size="17" text-anchor="middle" fill="#fff">删左</text>
+<rect x="155" y="205" width="115" height="115" rx="14" fill="#2BB5A8" stroke="#555"/>
+<text x="212" y="257" font-size="30" text-anchor="middle" font-weight="bold" fill="#fff">⌘B</text>
+<text x="212" y="293" font-size="17" text-anchor="middle" fill="#fff">分割</text>
+<rect x="280" y="205" width="115" height="115" rx="14" fill="#2BB5A8" stroke="#555"/>
+<text x="337" y="257" font-size="30" text-anchor="middle" font-weight="bold" fill="#fff">W</text>
+<text x="337" y="293" font-size="17" text-anchor="middle" fill="#fff">删右</text>
+<rect x="405" y="205" width="115" height="115" rx="14" fill="#2BB5A8" stroke="#555"/>
+<text x="462" y="257" font-size="30" text-anchor="middle" font-weight="bold" fill="#fff">空格</text>
+<text x="462" y="293" font-size="17" text-anchor="middle" fill="#fff">播放</text>
+<rect x="30" y="330" width="115" height="115" rx="14" fill="#F3D9C9" stroke="#555"/>
+<text x="87" y="382" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⌫</text>
+<text x="87" y="418" font-size="17" text-anchor="middle" fill="#333">删除片段</text>
+<rect x="155" y="330" width="115" height="115" rx="14" fill="#F3D9C9" stroke="#555"/>
+<text x="212" y="382" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">↑</text>
+<text x="212" y="418" font-size="17" text-anchor="middle" fill="#333">上一分割点</text>
+<rect x="280" y="330" width="115" height="115" rx="14" fill="#F3D9C9" stroke="#555"/>
+<text x="337" y="382" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">↓</text>
+<text x="337" y="418" font-size="17" text-anchor="middle" fill="#333">下一分割点</text>
+<rect x="405" y="330" width="115" height="115" rx="14" fill="#F3D9C9" stroke="#555"/>
+<text x="462" y="382" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">M</text>
+<text x="462" y="418" font-size="17" text-anchor="middle" fill="#333">标记</text>
+<rect x="30" y="455" width="115" height="115" rx="14" fill="#D9DCF0" stroke="#555"/>
+<text x="87" y="507" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">Fn</text>
+<text x="87" y="543" font-size="17" text-anchor="middle" fill="#333">按住:辅助层</text>
+<rect x="155" y="455" width="115" height="115" rx="14" fill="#D9DCF0" stroke="#555"/>
+<text x="212" y="507" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">N</text>
+<text x="212" y="543" font-size="17" text-anchor="middle" fill="#333">吸附</text>
+<rect x="280" y="455" width="115" height="115" rx="14" fill="#D9DCF0" stroke="#555"/>
+<text x="337" y="507" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⇧Z</text>
+<text x="337" y="543" font-size="17" text-anchor="middle" fill="#333">全览</text>
+<rect x="405" y="455" width="115" height="115" rx="14" fill="#D9DCF0" stroke="#555"/>
+<text x="462" y="507" font-size="30" text-anchor="middle" font-weight="bold" fill="#222">⌘S</text>
+<text x="462" y="543" font-size="17" text-anchor="middle" fill="#333">保存</text>
+<text x="540" y="140" font-size="15" fill="#777">← 上排 不常用</text>
+<text x="540" y="265" font-size="15" fill="#777">← 中排 手指常驻</text>
+<text x="540" y="390" font-size="15" fill="#777">← 下排 导航/删除</text>
+<text x="540" y="515" font-size="15" fill="#777">← 拇指排</text>
+<circle cx="150" cy="720" r="40" fill="#2BB5A8" stroke="#555"/>
+<text x="150" y="726" font-size="15" text-anchor="middle" fill="#fff">右上小旋钮</text>
+<text x="150" y="784" font-size="15" text-anchor="middle" fill="#222">转:逐帧 ← →</text>
+<text x="150" y="804" font-size="15" text-anchor="middle" fill="#222">按:播放/暂停</text>
+<circle cx="430" cy="720" r="40" fill="#2BB5A8" stroke="#555"/>
+<text x="430" y="726" font-size="15" text-anchor="middle" fill="#fff">另一小旋钮</text>
+<text x="430" y="784" font-size="15" text-anchor="middle" fill="#222">转:缩小/放大时间线</text>
+<text x="430" y="804" font-size="15" text-anchor="middle" fill="#222">按:全览 ⇧Z</text>
+<circle cx="720" cy="720" r="62" fill="#2BB5A8" stroke="#555"/>
+<text x="720" y="726" font-size="15" text-anchor="middle" fill="#fff">大旋钮</text>
+<text x="720" y="806" font-size="15" text-anchor="middle" fill="#222">转:音量</text>
+<text x="720" y="826" font-size="15" text-anchor="middle" fill="#222">按:静音</text>
+<text x="30" y="610" font-size="15" fill="#555">按住左下 Fn：上排 ⌘E 导出 / ⌘A 全选 / ⌘I 导入；中排前两键 时间线缩小 / 放大</text></svg>
